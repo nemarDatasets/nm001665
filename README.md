@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001665-blue)](https://doi.org/10.82901/nemar.nm001665)
+
 # Raw EEG data for 'Enhanced conflict monitoring via deep breathing'
 
 This is a raw EEG BIDS conversion of the complete `Raw data` directory from Figshare version 1 (10.6084/m9.figshare.5188030.v1, https://figshare.com/articles/dataset/Raw_EEG_data_for_Enhanced_conflict_monitoring_via_deep_breathing_/5188030/1), licensed CC BY 4.0. The source archive contains 320 tab-delimited 32-channel EEG blocks from 56 participant/group folders (Control: 13, DB5: 13, DB7: 13, DB9: 17), and all 320 blocks are converted here. The upstream spreadsheet and archive copies are omitted from this BIDS release.
