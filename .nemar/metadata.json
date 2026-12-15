@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kok Suen Cheng": {},
+    "Yun Fah Chang": {},
+    "Ray P.S. Han": {},
+    "Poh Foong Lee": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.5188030.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7717/peerj.3857",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001665",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001665",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Raw EEG data for 'Enhanced conflict monitoring via deep breathing'",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.97 GB (321 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw 32-channel EEG recorded during a Go/NoGo task from healthy young adults taking part in a study of short-duration, video-assisted deep breathing and conflict monitoring. Participants were assigned to a control group or to one of three deep-breathing groups (DB5, DB7, DB9). Recordings were made before the intervention, after it, and at a one-week follow-up. This is a BIDS conversion of the complete raw data from the original Figshare deposit, with 320 recording blocks from 56 participant/group folders.",
+  "methods_description": "EEG was recorded from 32 channels at 256 Hz with a Cz reference and Fpz ground, in a 50 Hz power-line environment. Participants performed a Go/NoGo task at three time points (pre-intervention, post-intervention, follow-up) across two visits one week apart. Values are in microvolts. The data are unfiltered raw recordings, and event lists were converted from the upstream files where available.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Go/NoGo"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "deep breathing"
+    },
+    {
+      "term": "conflict monitoring"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "29be0bbeb051d18a6e15cbfd3c80bc19fcebec23254870d4444727db14078c76"
+}
