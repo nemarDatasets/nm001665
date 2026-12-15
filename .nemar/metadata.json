@@ -1,12 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Raw EEG data for 'Enhanced conflict monitoring via deep breathing'",
+  "description": "Raw 32-channel EEG recorded during a Go/NoGo task from healthy young adults who took part in a deep breathing intervention study on conflict monitoring. Participants were assigned to a control group or to one of three deep-breathing groups (DB5, DB7, DB9). Recordings were made before the intervention, after it, and at a one-week follow-up. The dataset is a BIDS conversion of the Figshare deposit, with 320 recording blocks from 56 participant/group folders and event annotations where available.",
+  "methods_description": "EEG was acquired at 256 Hz from 32 scalp electrodes in the extended 10-20 arrangement, with a Cz reference, Fpz ground and a 50 Hz power-line environment. Participants performed a Go/NoGo paradigm at three time points: pre-intervention, post-intervention and follow-up. The follow-up session took place one week after the first visit. Data are stored as raw EEG in microvolts. The paper's FASTER preprocessing, rereferencing and epoching were not applied in this conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Kok Suen Cheng": {},
     "Yun Fah Chang": {},
     "Ray P.S. Han": {},
     "Poh Foong Lee": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Go/NoGo task"
+    },
+    {
+      "term": "deep breathing"
+    },
+    {
+      "term": "conflict monitoring"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5188030.v1",
@@ -29,14 +56,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Raw EEG data for 'Enhanced conflict monitoring via deep breathing'",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.97 GB (321 files)"
   ],
@@ -46,31 +70,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw 32-channel EEG recorded during a Go/NoGo task from healthy young adults taking part in a study of short-duration, video-assisted deep breathing and conflict monitoring. Participants were assigned to a control group or to one of three deep-breathing groups (DB5, DB7, DB9). Recordings were made before the intervention, after it, and at a one-week follow-up. This is a BIDS conversion of the complete raw data from the original Figshare deposit, with 320 recording blocks from 56 participant/group folders.",
-  "methods_description": "EEG was recorded from 32 channels at 256 Hz with a Cz reference and Fpz ground, in a 50 Hz power-line environment. Participants performed a Go/NoGo task at three time points (pre-intervention, post-intervention, follow-up) across two visits one week apart. Values are in microvolts. The data are unfiltered raw recordings, and event lists were converted from the upstream files where available.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Go/NoGo"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "deep breathing"
-    },
-    {
-      "term": "conflict monitoring"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "29be0bbeb051d18a6e15cbfd3c80bc19fcebec23254870d4444727db14078c76"
+  "source_hash": "dc53e196a5b21f659c7ffa34db2f52105d2393bc396f7429725f89aee546c189"
 }
