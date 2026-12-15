@@ -1,0 +1,11 @@
+{
+  "group": {
+    "Description": "Source intervention group",
+    "Levels": {
+      "Control": "No guided deep-breathing intervention",
+      "DB5": "Five-minute guided deep breathing",
+      "DB7": "Seven-minute guided deep breathing",
+      "DB9": "Nine-minute guided deep breathing"
+    }
+  }
+}

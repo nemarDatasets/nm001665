@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Converted all 320 upstream raw EEG blocks and 306 available eventlists from 10.6084/m9.figshare.5188030.v1 to BIDS BrainVision.

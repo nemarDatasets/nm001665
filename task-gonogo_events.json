@@ -1,0 +1,14 @@
+{
+  "trial_type": {
+    "Description": "Upstream event label",
+    "Levels": {
+      "go-correct": "Correct response to Go stimulus P",
+      "go-wrong": "Incorrect or missing response to Go stimulus P",
+      "nogo-correct": "Correct response inhibition to NoGo stimulus R",
+      "nogo-wrong": "Incorrect response to NoGo stimulus R"
+    }
+  },
+  "value": {
+    "Description": "Upstream numeric event code"
+  }
+}
